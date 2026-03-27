@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+asyncpg
+google-generativeai
+openai
+pydantic
+python-multipart
+httpx
